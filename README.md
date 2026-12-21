@@ -86,12 +86,12 @@ research_work/
 ├── desktop_app.py # настольное приложение
 ├── example.jpg # пример изображения
 ├── experiment_results/
-│ ├── best_model.pth # веса лучшей модели (не в git, в .gitignore)
+│ ├── best_model.pth # веса лучшей модели 
 │ ├── best_info.json # метрики выбранной модели
 │ ├── class_names.json # 101 класс Food-101
-│ ├── recipe_db.pkl # база рецептов (не в git, в .gitignore)
+│ ├── recipe_db.pkl # база рецептов 
 │ └── test_results.json # итоговые метрики на тесте
-└── fridge.json # локальное хранилище продуктов (создаётся при работе)
+└── fridge.json # локальное хранилище продуктов 
 
 ## Артефакты
 - `experiment_results/best_model.pth` — веса ResNet-50 (Fine-tuning). (https://www.dropbox.com/scl/fo/nfa9hfvaehc5lv6xj13zq/AH8qGnEV3kLVqJ4h1aW6j2g?rlkey=5rf9sal88obzkyiacutz2mclv&st=hv07ek2v&dl=0)
