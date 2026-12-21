@@ -93,6 +93,9 @@ research_work/
 │ └── test_results.json # итоговые метрики на тесте
 └── fridge.json # локальное хранилище продуктов (создаётся при работе)
 
+## Артефакты
+- `experiment_results/best_model.pth` — веса ResNet-50 (Fine-tuning). (https://www.dropbox.com/scl/fo/nfa9hfvaehc5lv6xj13zq/AH8qGnEV3kLVqJ4h1aW6j2g?rlkey=5rf9sal88obzkyiacutz2mclv&st=hv07ek2v&dl=0)
+- `experiment_results/recipe_db.pkl` — база рецептов (5000 записей).https://www.dropbox.com/scl/fo/nfa9hfvaehc5lv6xj13zq/AH8qGnEV3kLVqJ4h1aW6j2g?rlkey=5rf9sal88obzkyiacutz2mclv&st=hv07ek2v&dl=0
 
 ## Установка и запуск
 
