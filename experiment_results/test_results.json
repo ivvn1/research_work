@@ -1,0 +1,10 @@
+{
+  "test_size": 25250,
+  "top1_accuracy": 0.6254257425742574,
+  "macro_f1": 0.6232924296252839,
+  "inference_time_sec": 2710.5862505435944,
+  "ms_per_image": 107.34995051657799,
+  "device": "cpu",
+  "processor": "Intel64 Family 6 Model 60 Stepping 3, GenuineIntel",
+  "cpu_count": 8
+}
